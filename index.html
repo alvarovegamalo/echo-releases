@@ -48,7 +48,8 @@
   "priceCurrency": "USD",
   "availability": "https://schema.org/InStock",
   "url": "https://echo.alvarovm.uk/#precio",
-  "description": "Pago único, precio de lanzamiento"
+  "priceValidUntil": "2026-12-20",
+  "description": "Pago único, precio de lanzamiento hasta el 20 de diciembre de 2026"
  },
  "publisher": {
   "@type": "Organization",
@@ -197,9 +198,16 @@
   @media (max-width: 860px) {
     nav .links { display: none; }
     .lang { margin-left: auto; }
+    nav .wrap { gap: 12px; }
+    nav .btn { white-space: nowrap; }
     .strip, .grid, .steps, .price, .split { grid-template-columns: 1fr; }
     .strip { grid-template-columns: 1fr 1fr; }
     .foot .hints { display: none; }
+  }
+  @media (max-width: 480px) {
+    nav .btn { padding: 8px 12px; font-size: 13px; }
+    .brand { font-size: 17px; }
+    .lang { font-size: 0; } .lang::after { content: "EN"; font-size: 13px; }
   }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; scroll-behavior: auto; } }
 </style>
@@ -209,8 +217,10 @@
 <script>
   // ─── Edit these before publishing. Anything left empty is hidden on the page. ───
   const CONFIG = {
-    PRICE: "$25",                 // one-time; launch price (then $35)
-    PRICE_NOTE: "pago único · precio de lanzamiento (luego $35)",
+    PRICE: "$25",                 // one-time; launch price until LAUNCH_ENDS (then REGULAR_PRICE)
+    PRICE_NOTE: "pago único · precio de lanzamiento hasta el 20 de diciembre (luego $35)",
+    REGULAR_PRICE: "$35", REGULAR_NOTE: "pago único",
+    LAUNCH_ENDS: "2026-12-21T05:00:00Z",   // the end of Dec 20 in Ecuador; the checkout switches at the same moment
     WHATSAPP: "593999962080",     // contact and support (the site only, not the app)
     EMAIL: "avmlabs.dev.ec@gmail.com",
     DOWNLOAD: "https://github.com/alvarovegamalo/echo-releases/releases/latest/download/Echo.dmg",
@@ -225,6 +235,7 @@
       <a href="#funciones">Funciones</a><a href="#como">Cómo funciona</a><a href="#reuniones">Reuniones</a><a href="#precio">Precio</a><a href="#preguntas">Preguntas</a>
     </div>
     <a class="lang" href="en/" hreflang="en" lang="en">English</a>
+    <a class="btn btn-ghost" href="https://echo.alvarovm.uk/pagar/echo">Comprar</a>
     <a class="btn btn-primary js-download" href="#">Probar gratis</a>
   </div>
 </nav>
@@ -337,7 +348,7 @@
       <details><summary>¿Qué idiomas entiende?</summary><p>Español e inglés, y detecta automáticamente cuál estás hablando. Funciona mejor si cada frase está en un solo idioma; si mezclas los dos dentro de la misma frase, a veces traduce una parte.</p></details>
       <details><summary>¿Qué Mac necesito?</summary><p>Cualquier Mac con macOS 13 (Ventura) o posterior, con procesador Intel o Apple Silicon (M1, M2, M3, M4). En los Mac con Apple Silicon es todavía más rápido.</p></details>
       <details class="js-unsigned"><summary>¿Cómo lo instalo?</summary><p>Abre el archivo descargado y arrastra Echo a Aplicaciones. Al abrirlo, Echo te guía paso a paso para dar los permisos.</p></details>
-      <details><summary>¿Cómo lo compro?</summary><p>Toca <i>Comprar</i> y paga con PayPal o con tarjeta: ves tu clave al instante. Es un pago único ($25 de lanzamiento, luego $35); la pegas en Echo › Licencia y listo. Es tuya para siempre, con las actualizaciones de Echo 1.x incluidas. Sin suscripción.</p></details>
+      <details><summary>¿Cómo lo compro?</summary><p>Toca <i>Comprar</i> y paga con PayPal o con tarjeta: ves tu clave al instante. Es un pago único ($25 de lanzamiento hasta el 20 de diciembre, luego $35); la pegas en Echo › Licencia y listo. Es tuya para siempre, con las actualizaciones de Echo 1.x incluidas. Sin suscripción.</p></details>
       <details><summary>¿Puedo usarlo en varias Mac?</summary><p>Cada licencia es para una Mac. Si cambias de computadora, puedes desactivarla en la anterior y activarla en la nueva.</p></details>
     </div>
   </section>
@@ -361,6 +372,7 @@
 
 <script>
   // Config → page
+  if (Date.now() >= Date.parse(CONFIG.LAUNCH_ENDS)) Object.assign(CONFIG, { PRICE: CONFIG.REGULAR_PRICE, PRICE_NOTE: CONFIG.REGULAR_NOTE });
   document.querySelectorAll("[data-config]").forEach(el => { el.textContent = CONFIG[el.dataset.config] || ""; });
   document.querySelectorAll(".js-download").forEach(a => a.href = CONFIG.DOWNLOAD);
   const buy = CONFIG.WHATSAPP
