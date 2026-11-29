@@ -196,7 +196,15 @@
   [data-config]:empty, .hidden { display: none !important; }
 
   @media (max-width: 860px) {
-    nav .links { display: none; }
+    /* phones: logo and both buttons on top, the whole menu on a second row you can swipe */
+    html { scroll-padding-top: 112px; }
+    nav .wrap { flex-wrap: wrap; height: auto; min-height: 64px; row-gap: 0; }
+    nav .wrap > a { height: 64px; display: flex; align-items: center; }
+    nav .wrap > a.btn { height: auto; }
+    nav .links { order: 5; flex: 0 0 100%; margin: 0; gap: 20px; padding: 0 0 12px; font-size: 14px; overflow-x: auto; scrollbar-width: none;
+      -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
+    nav .links::-webkit-scrollbar { display: none; }
+    nav .links a { white-space: nowrap; flex: none; }
     .lang { margin-left: auto; }
     nav .wrap { gap: 12px; }
     nav .btn { white-space: nowrap; }
@@ -209,6 +217,7 @@
     .brand { font-size: 17px; }
     .lang { font-size: 0; } .lang::after { content: "EN"; font-size: 13px; }
   }
+  @media (max-width: 360px) { nav .wrap { gap: 8px; } .brand { font-size: 0; gap: 0; } nav .btn { padding: 8px 10px; } }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; scroll-behavior: auto; } }
 </style>
 </head>
@@ -235,7 +244,7 @@
       <a href="#funciones">Funciones</a><a href="#como">Cómo funciona</a><a href="#reuniones">Reuniones</a><a href="#precio">Precio</a><a href="#preguntas">Preguntas</a>
     </div>
     <a class="lang" href="en/" hreflang="en" lang="en">English</a>
-    <a class="btn btn-ghost" href="https://echo.alvarovm.uk/pagar/echo">Comprar</a>
+    <a class="btn btn-primary" href="https://echo.alvarovm.uk/pagar/echo">Comprar</a>
     <a class="btn btn-primary js-download" href="#">Probar gratis</a>
   </div>
 </nav>
