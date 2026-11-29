@@ -41,12 +41,11 @@
  ],
  "offers": {
   "@type": "Offer",
-  "price": "25",
+  "price": "35",
   "priceCurrency": "USD",
   "availability": "https://schema.org/InStock",
   "url": "https://echo.alvarovm.uk/en/#pricing",
-  "priceValidUntil": "2026-12-20",
-  "description": "One-time payment, launch price until December 20, 2026"
+  "description": "One-time payment"
  },
  "publisher": {
   "@type": "Organization",
@@ -223,8 +222,8 @@
 <script>
   // ─── Edit these before publishing. Anything left empty is hidden on the page. ───
   const CONFIG = {
-    PRICE: "$25",                 // one-time; launch price until LAUNCH_ENDS (then REGULAR_PRICE)
-    PRICE_NOTE: "one-time payment · launch price until December 20 (then $35)",
+    PRICE: "$35",                 // one-time; launch price until LAUNCH_ENDS (then REGULAR_PRICE)
+    PRICE_NOTE: "one-time payment",
     REGULAR_PRICE: "$35", REGULAR_NOTE: "one-time payment",
     LAUNCH_ENDS: "2026-12-21T05:00:00Z",   // the end of Dec 20 in Ecuador; the checkout switches at the same moment
     WHATSAPP: "593999962080",     // contact and support (the site only, not the app)
@@ -384,7 +383,7 @@
     : CONFIG.EMAIL ? "mailto:" + CONFIG.EMAIL + "?subject=" + encodeURIComponent("Buy Echo") : null;
   document.querySelectorAll(".js-buy").forEach(a => buy ? (a.href = buy) : a.classList.add("hidden"));
   if (!CONFIG.PRICE) document.querySelector(".plan.main .amount").replaceWith(Object.assign(document.createElement("div"),
-    { className: "per", style: "margin-top:14px", textContent: "Write to us for the launch price." }));
+    { className: "per", style: "margin-top:14px", textContent: "Write to us for the price." }));
   document.getElementById("year").textContent = new Date().getFullYear();
 
   // Live replica of Echo's recording card: a scrolling waveform that follows a simulated voice,
