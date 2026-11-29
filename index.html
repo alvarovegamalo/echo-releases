@@ -247,9 +247,9 @@
     <p class="lead">Dicta en cualquier app de tu Mac, en español y en inglés. Rápido, preciso y 100&nbsp;% privado: tu voz nunca sale de tu computadora.</p>
     <div class="cta">
       <a class="btn btn-primary js-download" href="#">Descargar · prueba gratis 7 días</a>
-      <a class="btn btn-ghost" href="#como">Ver cómo funciona</a>
+      <a class="btn btn-ghost" href="https://echo.alvarovm.uk/pagar/echo"><span>Comprar · <span data-config="PRICE"></span></span></a>
     </div>
-    <p class="fine">macOS 13 o posterior · Mac con Intel o Apple Silicon · sin tarjeta de crédito</p>
+    <p class="fine">7 días de prueba sin tarjeta · macOS 13 o posterior, Apple Silicon e Intel</p>
 
     <div class="demo" aria-hidden="true">
       <div class="card">
@@ -340,33 +340,31 @@
 
   <section id="preguntas">
     <div class="eyebrow grad-text">Preguntas frecuentes</div>
-    <h2>Lo que todos preguntan</h2>
+    <h2>Lo que todos preguntan.</h2>
     <div class="faq">
       <details><summary>¿Necesito internet?</summary><p>No. Echo funciona completamente dentro de tu Mac, incluso en modo avión. Solo necesitas internet para descargarlo.</p></details>
       <details><summary>¿Qué pasa con mi voz y mis textos?</summary><p>Se quedan en tu Mac. Echo no envía audio ni texto a ningún servidor, no tiene cuentas y no usa la nube. Puedes borrar tu historial cuando quieras.</p></details>
-      <details><summary>¿Funciona en cualquier aplicación?</summary><p>Sí: en cualquier lugar donde puedas escribir con el teclado. Echo pega el texto donde está tu cursor.</p></details>
-      <details><summary>¿Qué idiomas entiende?</summary><p>Español e inglés, y detecta automáticamente cuál estás hablando. Funciona mejor si cada frase está en un solo idioma; si mezclas los dos dentro de la misma frase, a veces traduce una parte.</p></details>
-      <details><summary>¿Qué Mac necesito?</summary><p>Cualquier Mac con macOS 13 (Ventura) o posterior, con procesador Intel o Apple Silicon (M1, M2, M3, M4). En los Mac con Apple Silicon es todavía más rápido.</p></details>
-      <details class="js-unsigned"><summary>¿Cómo lo instalo?</summary><p>Abre el archivo descargado y arrastra Echo a Aplicaciones. Al abrirlo, Echo te guía paso a paso para dar los permisos.</p></details>
-      <details><summary>¿Cómo lo compro?</summary><p>Toca <i>Comprar</i> y paga con PayPal o con tarjeta: ves tu clave al instante. Es un pago único ($25 de lanzamiento hasta el 20 de diciembre, luego $35); la pegas en Echo › Licencia y listo. Es tuya para siempre, con las actualizaciones de Echo 1.x incluidas. Sin suscripción.</p></details>
-      <details><summary>¿Puedo usarlo en varias Mac?</summary><p>Cada licencia es para una Mac. Si cambias de computadora, puedes desactivarla en la anterior y activarla en la nueva.</p></details>
+      <details><summary>¿Cómo pago?</summary><p>Con PayPal o con tarjeta de débito o crédito (a través de PayPal): toca <i>Comprar</i>, pagas y ves tu clave al instante; también te llega por correo. En Echo: <i>Licencia</i>, pegas la clave y listo. Es un pago único, para una Mac: Echo es tuyo para siempre, con las actualizaciones de Echo 1.x incluidas.</p></details>
+      <details><summary>¿Qué computadora necesito?</summary><p>Una Mac con macOS 13 (Ventura) o posterior, con Apple Silicon o Intel. En las Mac con Apple Silicon es todavía más rápido.</p></details>
+      <details><summary>¿Qué pasa cuando terminan los 7 días?</summary><p>Echo deja de dictar y te muestra dónde pegar tu clave. Tu historial y tu vocabulario se quedan: al comprar, sigues donde estabas.</p></details>
+      <details><summary>¿Tienes dudas o un problema?</summary><p>Escríbenos por WhatsApp al <a href="https://wa.me/593999962080?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Echo.">+593 99 996 2080</a> o a <a href="mailto:avmlabs.dev.ec@gmail.com">avmlabs.dev.ec@gmail.com</a>. Te responde quien hace Echo.</p></details>
     </div>
   </section>
 
   <div class="final">
     <img src="img/icon.png" alt="">
     <h2>Deja de escribir.<br><span class="grad-text">Empieza a hablar.</span></h2>
-    <p class="sub" style="margin: 0 auto 30px;">Descarga Echo y pruébalo gratis durante 7 días.</p>
+    <p class="sub" style="margin: 0 auto 30px;">Pruébalo gratis 7 días. Si te encanta, es tuyo para siempre con un solo pago.</p>
     <div class="cta">
-      <a class="btn btn-primary js-download" href="#">Descargar Echo gratis</a>
-      <a class="btn btn-ghost js-buy" href="#">Hablar con nosotros</a>
+      <a class="btn btn-primary js-download" href="#">Descargar · prueba gratis 7 días</a>
+      <a class="btn btn-ghost" href="https://echo.alvarovm.uk/pagar/echo"><span>Comprar · <span data-config="PRICE"></span></span></a>
     </div>
   </div>
 
   <footer>
-    <span>© <span id="year"></span> Echo · Hecho en Cuenca, Ecuador 🇪🇨 por <a href="https://avmlabs.alvarovm.uk/">AVM Labs</a></span>
+    <span>© <span id="year"></span> Echo, hecho en Cuenca, Ecuador, por <a href="https://avmlabs.alvarovm.uk/">AVM Labs</a></span>
     <span>Comparar: <a href="vs/superwhisper.html">Echo vs superwhisper</a> · <a href="vs/wispr-flow.html">Alternativa a Wispr Flow</a></span>
-    <span><span data-config="EMAIL"></span></span>
+    <span><a href="https://wa.me/593999962080?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Echo.">WhatsApp</a> · <a href="mailto:avmlabs.dev.ec@gmail.com">Correo</a></span>
   </footer>
 </main>
 
@@ -381,8 +379,6 @@
   document.querySelectorAll(".js-buy").forEach(a => buy ? (a.href = buy) : a.classList.add("hidden"));
   if (!CONFIG.PRICE) document.querySelector(".plan.main .amount").replaceWith(Object.assign(document.createElement("div"),
     { className: "per", style: "margin-top:14px", textContent: "Escríbenos para conocer el precio de lanzamiento." }));
-  if (CONFIG.NOTARIZED) document.querySelector(".js-unsigned p").textContent =
-    "Abre el archivo descargado y arrastra Echo a Aplicaciones. Al abrirlo, Echo te guía paso a paso para dar los permisos.";
   document.getElementById("year").textContent = new Date().getFullYear();
 
   // Live replica of Echo's recording card: a scrolling waveform that follows a simulated voice,
