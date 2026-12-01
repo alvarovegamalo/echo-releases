@@ -1,9 +1,9 @@
 {
- "version": "1.5.1",
- "build": 11,
- "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.5.1/Echo-1.5.1.dmg",
+ "version": "1.5.2",
+ "build": 12,
+ "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.5.2/Echo-1.5.2.dmg",
  "notes": {
-  "es": "Corregido: el recuadro gris alrededor de la ventana de Echo. La grabación se guarda hasta que el texto está a salvo. Echo carga el modelo mientras hablas: menos espera al terminar. El aviso aparece antes sobre apps en pantalla completa. Actualizaciones más seguras. Correcciones de cierres inesperados en Mac con Apple silicon.",
-  "en": "Fixed: the grey box around Echo's overlay. Recordings are kept until their text is safe. Echo loads the model while you talk: less waiting when you stop. The overlay shows sooner over full-screen apps. Safer updates. Crash fixes on Apple silicon Macs."
+  "es": "Mezcla de español e inglés más fiable: ya no se pierde ni se traduce una frase en el otro idioma. Nuevo: dictado en italiano (Idioma → Italiano) y menú Idioma en la barra de menús. La vista previa en vivo queda desactivada.",
+  "en": "More reliable Spanish/English mixing: a sentence in the other language is no longer lost or translated. New: Italian dictation (Language → Italiano) and a Language menu in the menu bar. The live preview is now off."
  }
 }
