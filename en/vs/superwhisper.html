@@ -40,48 +40,41 @@
 </script>
 <link rel="icon" href="../../img/icon.png">
 <style>
-@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(../../img/InstrumentSerif-Regular.woff2) format("woff2")}
-@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(../../img/InstrumentSerif-Italic.woff2) format("woff2")}
-:root{--bg:#f4efe5;--bg2:#ebe4d5;--card:#fbf8f1;--line:rgba(23,20,15,.15);--text:#17140f;--muted:#4c463b;--dim:#6b6456;--rec:#c8320f;--night:#17140f;--on-night:#f4efe5;--on-night2:#bdb5a4;--serif:"Instrument Serif",Georgia,serif;--ease:cubic-bezier(.16,1,.3,1)}
+:root{--bg:#0a0a0f;--bg2:#12121a;--card:#16161f;--line:rgba(255,255,255,.08);--text:#f2f2f7;--muted:#a1a1b3;--dim:#8e8ea0;--c1:#4dd9f2;--c2:#8c80ff;--c3:#f272d9;--grad:linear-gradient(90deg,var(--c1),var(--c2) 50%,var(--c3));--radius:18px}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
-::selection{background:var(--rec);color:#fff}
-:focus-visible{outline:2px solid var(--rec);outline-offset:3px;border-radius:4px}
 .wrap{max-width:860px;margin:0 auto;padding:0 24px}
-nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(244,239,229,.86);border-bottom:1px solid var(--line)}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:rgba(10,10,15,.72);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;height:64px;gap:20px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:650;font-size:18px;text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;text-decoration:none}
 .brand img{width:30px;height:30px}
 nav .links{margin-left:auto;font-size:15px}
 nav .links a{color:var(--muted);text-decoration:none}
-nav .links a:hover{color:var(--text)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1px solid transparent;transition:transform .2s var(--ease),background .2s}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .15s}
 .btn:hover{transform:translateY(-1px)}
-.btn-primary{background:var(--rec);color:#fff;box-shadow:0 6px 14px -6px rgba(0,0,0,.45)}
-.btn-primary:hover{background:#b02b0b}
-.btn-ghost{border-color:var(--text);color:var(--text)}
-.btn-ghost:hover{background:var(--text);color:var(--bg)}
-nav .btn{padding:9px 18px;font-size:14px}
-header.hero{padding:76px 0 20px}
+.btn-primary{background:var(--grad);color:#0a0a0f;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.btn-ghost{background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text)}
+nav .btn{padding:9px 16px;font-size:14px}
+header.hero{padding:70px 0 20px}
 .crumbs{font-size:14px;color:var(--dim);margin-bottom:18px}
 .crumbs a{text-decoration:underline;text-underline-offset:3px}
-h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6.4vw,68px);line-height:1;letter-spacing:-.02em;margin-bottom:22px;text-wrap:balance}
-.lead{font-size:clamp(18px,2.2vw,21px);color:var(--muted);max-width:62ch}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.fine{margin-top:16px;font-size:14px;color:var(--dim)}
-section{padding:64px 0 0}
-h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,42px);letter-spacing:-.015em;line-height:1.05;margin-bottom:16px}
-p{color:var(--muted);margin-bottom:14px;max-width:70ch}
+h1{font-size:clamp(34px,5.6vw,54px);line-height:1.08;letter-spacing:-.03em;font-weight:800;margin-bottom:18px}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--muted)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.fine{margin-top:14px;font-size:14px;color:var(--dim)}
+section{padding:56px 0 0}
+h2{font-size:clamp(26px,3.6vw,34px);letter-spacing:-.02em;line-height:1.15;margin-bottom:14px;font-weight:800}
+p{color:var(--muted);margin-bottom:14px}
 p b,li b{color:var(--text);font-weight:600}
 .pick{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
 .box h3{font-size:19px;margin-bottom:10px}
 .box ul{list-style:none}
-.box li{color:var(--muted);padding:6px 0 6px 26px;position:relative;font-size:16px}
-.box li::before{content:"";position:absolute;left:2px;top:14px;width:11px;height:6px;border-left:2px solid var(--rec);border-bottom:2px solid var(--rec);transform:rotate(-45deg)}
-.tw{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.box li{color:var(--muted);padding:5px 0 5px 26px;position:relative;font-size:16px}
+.box li::before{content:"✓";position:absolute;left:0;color:var(--c1);font-weight:800}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius)}
 table{border-collapse:collapse;width:100%;min-width:560px;font-size:15.5px}
 th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td{border-bottom:0}
@@ -89,17 +82,13 @@ th{background:var(--bg2);font-size:14px}
 td:first-child{color:var(--text);font-weight:600}
 td{color:var(--muted)}
 .note{font-size:14px;color:var(--dim);margin-top:10px}
-.final{margin:80px 0 0;text-align:center;padding:56px 24px;border-radius:28px;background:var(--night);color:var(--on-night)}
-.final p{color:var(--on-night2);margin-inline:auto}
+.final{margin:70px 0 0;text-align:center;padding:48px 24px;border-radius:28px;background:radial-gradient(500px 220px at 50% 0%,rgba(140,128,255,.25),transparent 70%),var(--bg2);border:1px solid var(--line)}
 .final img{width:72px;height:72px;margin-bottom:14px}
 .final h2{margin-bottom:10px}
 .final .cta{justify-content:center}
-.final .btn-ghost{border-color:var(--on-night);color:var(--on-night)}
-.final .btn-ghost:hover{background:var(--on-night);color:var(--night)}
 footer{padding:46px 0 60px;color:var(--dim);font-size:14px}
 footer a{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:700px){.pick{grid-template-columns:1fr}nav .links{display:none}.cta .btn{width:100%;justify-content:center}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:700px){.pick{grid-template-columns:1fr}nav .links{display:none}}
 </style>
 </head>
 <body>
@@ -117,6 +106,6 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 <section><h2>Price: one-time vs subscription</h2><p>superwhisper Pro is $8.49 a month, $84.99 a year or $249.99 once. Echo is $35 once. If you will dictate for years, a one-time price costs far less over time. If you prefer a low monthly fee or need Pro features, superwhisper's subscription also makes sense. superwhisper also has a free tier with small local models, handy for trying it out.</p></section><section><h2>Privacy and working offline</h2><p>Echo processes everything on your Mac: your voice never leaves the computer and it works with no connection, on a plane or on bad Wi-Fi. superwhisper can also run local models. Its Pro plan adds cloud models and your own API keys, so check which mode you use if privacy is your priority.</p></section><section><h2>Spanish, English and mixed sentences</h2><p>Echo is made in Ecuador and its interface is Spanish-first. It dictates in Spanish, in English, and in both inside one sentence, which is common if you work with technical terms or with clients in two languages. You can add custom vocabulary for names and acronyms.</p></section><section><h2>Where superwhisper is better</h2><p>To be clear: superwhisper has more platforms (Windows and iOS), more model options, translation, file transcription and your own API keys. If you need any of these, or want to dictate on an iPhone, superwhisper covers more ground than Echo. Echo is a smaller app made by one person, focused on doing Mac dictation well.</p></section><section><h2>How to try Echo</h2><p>Download the app and use it for 7 days with no card. If you like it, you buy it on the site with PayPal or a card and get your key right away. You can install both apps and compare them with your own voice and your own apps. That is the best test.</p></section>
 <div class="final"><img src="../../img/icon.png" alt=""><h2>Try it for 7 days, no card</h2><p>If Echo is not for you, you lose nothing. You buy it on the site with PayPal or a card, and your key shows right away.</p><div class="cta"><a class="btn btn-primary" href="https://github.com/alvarovegamalo/echo-releases/releases/latest/download/Echo.dmg">Download free · 7-day trial</a><a class="btn btn-ghost" href="../#pricing">See Echo pricing</a></div></div>
 </main>
-<div class="wrap"><footer>© 2026 Echo · Made in Cuenca, Ecuador by <a href="https://avmlabs.alvarovm.uk/">AVM Labs</a></footer></div>
+<div class="wrap"><footer>© 2026 Echo · Made in Cuenca, Ecuador 🇪🇨 by <a href="https://avmlabs.alvarovm.uk/">AVM Labs</a></footer></div>
 </body>
 </html>
