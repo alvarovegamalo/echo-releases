@@ -1,9 +1,9 @@
 {
- "version": "1.5.0",
- "build": 10,
- "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.5.0/Echo-1.5.0.dmg",
+ "version": "1.5.1",
+ "build": 11,
+ "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.5.1/Echo-1.5.1.dmg",
  "notes": {
-  "es": "Echo ya no pierde dictados: el audio se guarda mientras hablas y, si algo falla, queda en Inicio para transcribirlo. Los dictados largos se transcriben mientras hablas. Esc durante «Transcribiendo…» deja de esperar. Las actualizaciones se instalan con un clic. Más rápido con pausas largas y al mezclar idiomas.",
-  "en": "Echo no longer loses dictations: audio is saved as you speak, and if anything fails it waits on Home to be transcribed. Long dictations are transcribed while you talk. Esc during \"Transcribing…\" stops waiting. Updates install in one click. Faster with long pauses and mixed languages."
+  "es": "Corregido: el recuadro gris alrededor de la ventana de Echo. La grabación se guarda hasta que el texto está a salvo. Echo carga el modelo mientras hablas: menos espera al terminar. El aviso aparece antes sobre apps en pantalla completa. Actualizaciones más seguras. Correcciones de cierres inesperados en Mac con Apple silicon.",
+  "en": "Fixed: the grey box around Echo's overlay. Recordings are kept until their text is safe. Echo loads the model while you talk: less waiting when you stop. The overlay shows sooner over full-screen apps. Safer updates. Crash fixes on Apple silicon Macs."
  }
 }
