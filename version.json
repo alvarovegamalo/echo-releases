@@ -1,9 +1,9 @@
 {
- "version": "1.4.0",
- "build": 9,
- "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.4.0/Echo-1.4.0.dmg",
+ "version": "1.5.0",
+ "build": 10,
+ "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.5.0/Echo-1.5.0.dmg",
  "notes": {
-  "es": "Tu clave de Echo ahora funciona en hasta dos Macs tuyas. La primera vez Echo la confirma por internet y luego una vez al mes; sin internet sigue funcionando.",
-  "en": "Your Echo key now works on up to two of your Macs. Echo confirms it online the first time, then once a month; it keeps working without internet."
+  "es": "Echo ya no pierde dictados: el audio se guarda mientras hablas y, si algo falla, queda en Inicio para transcribirlo. Los dictados largos se transcriben mientras hablas. Esc durante «Transcribiendo…» deja de esperar. Las actualizaciones se instalan con un clic. Más rápido con pausas largas y al mezclar idiomas.",
+  "en": "Echo no longer loses dictations: audio is saved as you speak, and if anything fails it waits on Home to be transcribed. Long dictations are transcribed while you talk. Esc during \"Transcribing…\" stops waiting. Updates install in one click. Faster with long pauses and mixed languages."
  }
 }
