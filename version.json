@@ -1,9 +1,9 @@
 {
- "version": "1.5.2",
- "build": 12,
- "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.5.2/Echo-1.5.2.dmg",
+ "version": "1.5.3",
+ "build": 13,
+ "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.5.3/Echo-1.5.3.dmg",
  "notes": {
-  "es": "Mezcla de español e inglés más fiable: ya no se pierde ni se traduce una frase en el otro idioma. Nuevo: dictado en italiano (Idioma → Italiano) y menú Idioma en la barra de menús. La vista previa en vivo queda desactivada.",
-  "en": "More reliable Spanish/English mixing: a sentence in the other language is no longer lost or translated. New: Italian dictation (Language → Italiano) and a Language menu in the menu bar. The live preview is now off."
+  "es": "Nueva ventana de actualización: muestra las novedades, el progreso de la descarga con el tiempo restante y cada paso de la instalación. La descarga se puede cancelar.",
+  "en": "New update window: shows what's new, download progress with time left, and each install step. The download can be cancelled."
  }
 }
