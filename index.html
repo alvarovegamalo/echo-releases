@@ -3,20 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Echo · Dictado por voz para Mac en español e inglés, sin internet</title>
+<title>Echo · Dictado por voz para Mac en español, inglés e italiano, sin internet</title>
 <link rel="canonical" href="https://echo.alvarovm.uk/">
 <link rel="alternate" hreflang="es" href="https://echo.alvarovm.uk/">
 <link rel="alternate" hreflang="en" href="https://echo.alvarovm.uk/en/">
+<link rel="alternate" hreflang="it" href="https://echo.alvarovm.uk/it/">
 <link rel="alternate" hreflang="x-default" href="https://echo.alvarovm.uk/en/">
-<meta name="description" content="Habla y Echo escribe en cualquier app de tu Mac, en español y en inglés. Rápido, preciso y 100 % privado: funciona sin internet. Prueba gratis 7 días.">
+<meta name="description" content="Habla y Echo escribe en cualquier app de tu Mac, en español, inglés o italiano. Rápido, preciso y 100 % privado: funciona sin internet. Prueba gratis 7 días.">
 <meta property="og:title" content="Echo · Habla. Echo escribe.">
-<meta property="og:description" content="Dictado por voz para Mac en español e inglés. Sin internet, 100 % privado. Prueba gratis 7 días.">
+<meta property="og:description" content="Dictado por voz para Mac en español, inglés e italiano. Sin internet, 100 % privado. Prueba gratis 7 días.">
 <meta property="og:image" content="https://echo.alvarovm.uk/img/icon.png">
 <meta property="og:url" content="https://echo.alvarovm.uk/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Echo">
 <meta property="og:locale" content="es_EC">
 <meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="it_IT">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 {
@@ -25,17 +27,19 @@
  "name": "Echo",
  "alternateName": "Echo dictado por voz",
  "url": "https://echo.alvarovm.uk/",
- "description": "Dictado por voz para Mac en español e inglés: habla y Echo escribe en cualquier app. Funciona sin internet y es 100 % privado: tu voz nunca sale de tu Mac. Incluye transcripción de reuniones y vocabulario propio.",
+ "description": "Dictado por voz para Mac en español, inglés e italiano: habla y Echo escribe en cualquier app. Funciona sin internet y es 100 % privado: tu voz nunca sale de tu Mac. Incluye transcripción de reuniones y vocabulario propio.",
  "applicationCategory": "UtilitiesApplication",
  "operatingSystem": "macOS 13 o posterior (Apple Silicon e Intel)",
  "inLanguage": [
   "es",
-  "en"
+  "en",
+  "it"
  ],
  "image": "https://echo.alvarovm.uk/img/icon.png",
  "downloadUrl": "https://github.com/alvarovegamalo/echo-releases/releases/latest/download/Echo.dmg",
  "featureList": [
   "Dictado en español e inglés, también mezclados",
+  "Dictado en italiano",
   "Funciona sin internet",
   "Escribe en cualquier app del Mac",
   "Transcripción de reuniones",
@@ -189,8 +193,11 @@
   .final img { width: 84px; height: 84px; margin-bottom: 16px; }
   footer { padding: 46px 0 60px; color: var(--dim); font-size: 14px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
   footer a { text-decoration: underline; text-underline-offset: 3px; }
-  .lang { font-size: 14px; color: var(--muted); }
-  .lang:hover { color: var(--text); }
+  /* language: three short codes, the current one filled */
+  .lang { display: flex; flex: none; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid var(--line); font-size: 12px; font-weight: 600; letter-spacing: .04em; }
+  .lang a, .lang span { padding: 5px 8px; border-radius: 999px; color: var(--muted); transition: color .2s, background .2s; }
+  .lang a:hover { color: var(--text); background: rgba(255,255,255,.06); }
+  .lang [aria-current] { color: var(--text); background: rgba(255,255,255,.12); }
 
   [data-config]:empty, .hidden { display: none !important; }
 
@@ -212,9 +219,9 @@
     .foot .hints { display: none; }
   }
   @media (max-width: 480px) {
-    nav .btn { padding: 8px 12px; font-size: 13px; }
+    nav .btn { padding: 8px 10px; font-size: 13px; }
+    nav .wrap { gap: 8px; }
     .brand { font-size: 17px; }
-    .lang { font-size: 0; } .lang::after { content: "EN"; font-size: 13px; }
   }
   @media (max-width: 360px) { nav .wrap { gap: 8px; } .brand { font-size: 0; gap: 0; } nav .btn { padding: 8px 10px; } }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; scroll-behavior: auto; } }
@@ -240,10 +247,9 @@
   <div class="wrap">
     <a class="brand" href="#"><img src="img/icon.png" alt="">Echo</a>
     <div class="links">
-      <a href="#funciones">Funciones</a><a href="#como">Cómo funciona</a><a href="#reuniones">Reuniones</a><a href="#precio">Precio</a><a href="#preguntas">Preguntas</a>
+      <a href="#funciones">Funciones</a><a href="#precio">Precio</a><a href="#preguntas">Preguntas</a>
     </div>
-    <a class="lang" href="en/" hreflang="en" lang="en">English</a>
-    <a class="btn btn-primary" href="https://echo.alvarovm.uk/pagar/echo">Comprar</a>
+    <div class="lang" role="group" aria-label="Idioma"><span aria-current="true" lang="es" title="Español">ES</span><a href="en/" hreflang="en" lang="en" title="English" aria-label="English">EN</a><a href="it/" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a></div>
     <a class="btn btn-primary js-download" href="#">Probar gratis</a>
   </div>
 </nav>
@@ -252,7 +258,7 @@
   <div class="wrap">
     <span class="pill">🇪🇨 Hecho en Cuenca · <b>para Mac</b></span>
     <h1>Habla.<br><span class="grad-text">Echo escribe.</span></h1>
-    <p class="lead">Dicta en cualquier app de tu Mac, en español y en inglés. Rápido, preciso y 100&nbsp;% privado: tu voz nunca sale de tu computadora.</p>
+    <p class="lead">Dicta en cualquier app de tu Mac, en español, inglés o italiano. Rápido, preciso y 100&nbsp;% privado: tu voz nunca sale de tu computadora.</p>
     <div class="cta">
       <a class="btn btn-primary js-download" href="#">Descargar · prueba gratis 7 días</a>
       <a class="btn btn-ghost" href="https://echo.alvarovm.uk/pagar/echo"><span>Comprar · <span data-config="PRICE"></span></span></a>
@@ -286,7 +292,7 @@
     <p class="sub">Hablas unas 150 palabras por minuto; escribes unas 40. Echo convierte tu voz en texto limpio, con puntuación, donde está tu cursor.</p>
     <div class="grid">
       <div class="feat"><div class="ic">⌨️</div><h3>Funciona en todas tus apps</h3><p>Correo, WhatsApp Web, Word, Google Docs, Notion, Slack… Si puedes escribir ahí, puedes dictar ahí. (Pide el permiso de Accesibilidad de macOS.)</p></div>
-      <div class="feat"><div class="ic">🗣️</div><h3>Bilingüe de verdad</h3><p>Habla en español o en inglés y Echo lo reconoce solo. Con tildes, ñ y signos de pregunta ¿así? como debe ser.</p></div>
+      <div class="feat"><div class="ic">🗣️</div><h3>Bilingüe de verdad</h3><p>Habla en español o en inglés, incluso en la misma frase, y Echo lo reconoce solo. Con tildes, ñ y signos de pregunta ¿así? como debe ser. Y en italiano: elige Italiano y dicta.</p></div>
       <div class="feat"><div class="ic">🔒</div><h3>Privado por diseño</h3><p>La inteligencia artificial corre dentro de tu Mac. Ni tu voz ni tus textos se envían a ningún servidor. Nunca.</p></div>
       <div class="feat"><div class="ic">👥</div><h3>Transcribe tus reuniones</h3><p>Graba llamadas de Zoom, Meet o Teams y obtén la transcripción separando lo que dices tú de lo que dicen los demás: Tú y Otros.</p></div>
       <div class="feat"><div class="ic">📖</div><h3>Aprende tus palabras</h3><p>Agrega nombres de clientes, marcas o términos técnicos y Echo los escribirá bien casi siempre. También puedes crear reemplazos exactos.</p></div>
@@ -299,7 +305,7 @@
     <h2>Tres pasos. Eso es todo.</h2>
     <div class="steps">
       <div class="step"><h3>Presiona tu atajo</h3><p>En cualquier app, donde esté tu cursor. Aparece una pequeña ventana con las ondas de tu voz.</p><div class="keys"><kbd>⌃</kbd><kbd>⌥</kbd><kbd>Espacio</kbd></div></div>
-      <div class="step"><h3>Habla con naturalidad</h3><p>En español, en inglés, rápido o despacio. Haz pausas para pensar; Echo espera.</p></div>
+      <div class="step"><h3>Habla con naturalidad</h3><p>En español, en inglés o en italiano, rápido o despacio. Haz pausas para pensar; Echo espera.</p></div>
       <div class="step"><h3>Presiona otra vez</h3><p>En unos segundos, el texto aparece escrito, con mayúsculas y puntuación. Listo para enviar.</p></div>
     </div>
   </section>
@@ -333,7 +339,7 @@
       <div class="plan">
         <h3>Prueba gratis</h3>
         <div class="amount">$0</div><div class="per">7 días · todas las funciones</div>
-        <ul class="checks"><li>Dictado ilimitado en español e inglés</li><li>Reuniones y vocabulario</li><li>Sin tarjeta, sin registro</li></ul>
+        <ul class="checks"><li>Dictado ilimitado en español, inglés e italiano</li><li>Reuniones y vocabulario</li><li>Sin tarjeta, sin registro</li></ul>
         <a class="btn btn-ghost js-download" href="#">Descargar Echo</a>
       </div>
       <div class="plan main">
