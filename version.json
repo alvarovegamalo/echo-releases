@@ -1,9 +1,9 @@
 {
- "version": "1.6.1",
- "build": 15,
- "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.6.1/Echo-1.6.1.dmg",
+ "version": "1.7.0",
+ "build": 16,
+ "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.7.0/Echo-1.7.0.dmg",
  "notes": {
-  "es": "Mucho más rápida en Macs con Intel: en nuestras pruebas, la espera tras un dictado de entre 24 y 73 segundos bajó de unos 27 a unos 4 segundos, porque Echo ya no relee una y otra vez el ruido de las pausas y va transcribiendo mientras hablas. También inventa menos palabras cuando hay ruido de fondo y conserva mejor las frases en inglés dentro de un dictado en español.",
-  "en": "Much faster on Intel Macs: in our tests, the wait after a dictation of 24 to 73 seconds dropped from about 27 to about 4 seconds, because Echo no longer re-reads the noise in pauses again and again, and it transcribes while you talk. It also makes up fewer words when there is background noise, and better keeps English phrases inside a Spanish dictation."
+  "es": "Mucho más rápida, sobre todo en Macs con Intel: en nuestras pruebas, una frase corta aparece en menos de un segundo (antes tardaba unos 4) y un dictado de 30 a 80 segundos, en unos 2 o 3. En Macs con Apple silicon es casi instantánea. Echo está lista en cuanto empiezas a hablar, con la misma precisión en español e inglés. El modelo más preciso ahora también funciona en macOS 13.",
+  "en": "Much faster, above all on Intel Macs: in our tests a short sentence appears in under a second (it took about 4) and a dictation of 30 to 80 seconds in about 2 or 3. On Apple silicon it is almost instant. Echo is ready as soon as you start talking, with the same accuracy in Spanish and English. The most accurate model now works on macOS 13 too."
  }
 }
