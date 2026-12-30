@@ -1,9 +1,9 @@
 {
- "version": "1.7.0",
- "build": 16,
- "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.7.0/Echo-1.7.0.dmg",
+ "version": "1.7.1",
+ "build": 17,
+ "url": "https://github.com/alvarovegamalo/echo-releases/releases/download/v1.7.1/Echo-1.7.1.dmg",
  "notes": {
-  "es": "Mucho más rápida, sobre todo en Macs con Intel: en nuestras pruebas, una frase corta aparece en menos de un segundo (antes tardaba unos 4) y un dictado de 30 a 80 segundos, en unos 2 o 3. En Macs con Apple silicon es casi instantánea. Echo está lista en cuanto empiezas a hablar, con la misma precisión en español e inglés. El modelo más preciso ahora también funciona en macOS 13.",
-  "en": "Much faster, above all on Intel Macs: in our tests a short sentence appears in under a second (it took about 4) and a dictation of 30 to 80 seconds in about 2 or 3. On Apple silicon it is almost instant. Echo is ready as soon as you start talking, with the same accuracy in Spanish and English. The most accurate model now works on macOS 13 too."
+  "es": "Las palabras de tu Vocabulario vuelven a respetarse: Echo las reconoce por cómo suenan, aunque las oiga un poco distintas. Al corregir un dictado, también puede recordar lo que oyó mal. La ventana de dictado ya no se traba al empezar a hablar.",
+  "en": "Your Vocabulary words stick again: Echo recognizes them by how they sound, even when it hears them slightly differently. When you correct a dictation, it can also remember what it misheard. The dictation window no longer stutters when you start talking."
  }
 }
